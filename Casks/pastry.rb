@@ -8,7 +8,7 @@ cask "pastry" do
   homepage "https://github.com/skalidindi/pastry"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Pastry.app"
   binary "#{appdir}/Pastry.app/Contents/Helpers/pastry"
