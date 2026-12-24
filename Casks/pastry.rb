@@ -1,6 +1,6 @@
 cask "pastry" do
-  version "0.1.0"
-  sha256 "2b24dcd27dc3e11ebc9006d1f9cd4671d979e0e6872976c1b5bd455d336b7923"
+  version "0.2.0"
+  sha256 "5f5ed5c3d70870bd1088bb0f4d59c97f483008dd0bd9693f7a85e3a1e97710b2"
 
   url "https://github.com/skalidindi/pastry/releases/download/v#{version}/Pastry-#{version}.zip"
   name "Pastry"
